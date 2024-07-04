@@ -4,3 +4,6 @@ Welcome to the weather-sense wiki!
 
 ![image](https://github.com/Leftium/weather-sense/assets/381217/4d415058-00be-480f-9984-c205de2ba8d6)
 
+![image](https://github.com/Leftium/weather-sense/assets/381217/5044dca1-6616-48c8-85c6-450511997bbe)
+
+
